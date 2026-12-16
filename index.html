@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{BUSINESS_NAME}} — Local Services</title>
+  <meta name="description" content="Fast, reliable local services in {{CITY}}. View services, starting prices, and live opening hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">{{BUSINESS_NAME}}</a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#hours">Hours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>{{HERO_HEADLINE}}</h1>
+        <p>{{HERO_SUBTEXT}}</p>
+        <div class="btn-group">
+          <a href="tel:{{PHONE_RAW}}" class="btn btn-primary">Call Now</a>
+          <a href="https://wa.me/{{WHATSAPP_RAW}}" class="btn btn-outline">WhatsApp Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2>Services &amp; Starting Prices</h2>
+        <div id="services-grid" class="grid">
+          <div class="card">
+            <h3>Sample Service 1</h3>
+            <p>Replace this automatically by connecting your Google Sheet CSV in app.js.</p>
+            <div class="price">₹500+</div>
+          </div>
+          <div class="card">
+            <h3>Sample Service 2</h3>
+            <p>Clean, mobile-friendly cards that update live whenever you edit the sheet.</p>
+            <div class="price">₹1,200+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="section">
+      <div class="container">
+        <h2>Opening Hours</h2>
+        <ul id="hours-list" class="hours-list">
+          <li><span>Mon – Sat</span><span>9:00 AM – 7:00 PM</span></li>
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Visit or Reach Us</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Location</h3>
+            <p>{{FULL_ADDRESS}}</p>
+          </div>
+          <div class="card">
+            <h3>Phone &amp; WhatsApp</h3>
+            <p>{{PHONE_DISPLAY}}</p>
+            <p style="margin-top: 8px;">
+              <a href="https://wa.me/{{WHATSAPP_RAW}}" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Chat on WhatsApp</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> {{BUSINESS_NAME}}. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
