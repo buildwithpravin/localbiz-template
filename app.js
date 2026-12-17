@@ -1,6 +1,6 @@
 // Replace these with each client's published Google Sheets CSV URLs
-const SERVICES_CSV_URL = "";
-const HOURS_CSV_URL = "";
+const SERVICES_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRj52XOXTqyHFJDLPtDxq8bSJwIMih8S3XB2M_HZiSrbi95zDvNGGYrIWyU1OmjIw/pub?gid=649080728&single=true&output=csv";
+const HOURS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRj52XOXTqyHFJDLPtDxq8bSJwIMih8S3XB2M_HZiSrbi95zDvNGGYrIWyU1OmjIw/pub?gid=539663652&single=true&output=csv";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
